@@ -273,9 +273,8 @@
     {
       "id": "ytdlp",
       "name": "MeTube (yt-dlp)",
-      "desc": "β 未在 MINAS 实测。yt-dlp 网页版：贴链接就下载(YouTube/B站/Twitter 等上千站点)，支持歌单/频道订阅追更，可在设置里上传 cookies.txt 下载会员限定内容。下载落 /media 用户库树(影音库可见)，默认目录 /media/videos。页面无登录，局域网内均可访问",
+      "desc": "yt-dlp 网页版：贴链接就下载(YouTube/B站/Twitter 等上千站点)，支持歌单/频道订阅追更，可在设置里上传 cookies.txt 下载会员限定内容。下载落 /media 用户库树(影音库可见)，默认目录 /media/videos。页面无登录，局域网内均可访问",
       "version": "latest",
-      "beta": true,
       "registerId": 909,
       "iconFile": "ytdlp.png",
       "docker": {
