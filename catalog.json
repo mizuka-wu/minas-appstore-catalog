@@ -146,7 +146,6 @@
       "name": "Home Assistant",
       "desc": "智能家居中枢：一体自带米家集成(xiaomi-miot)，可再经 HomeKit Bridge 桥给苹果家庭。host 网络 :8123，数据库放 pool 盘护 eMMC。应用中心点开=跳转直连(手机可用)；PC 端请用浏览器开 http://NAS:8123（HA 不支持子路径挂载）",
       "version": "stable",
-      "beta": true,
       "registerId": 908,
       "iconFile": "homeassistant.png",
       "docker": {
