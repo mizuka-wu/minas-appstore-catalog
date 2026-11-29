@@ -292,8 +292,7 @@
           "TZ": "Asia/Shanghai",
           "DOWNLOAD_DIR": "/media/videos",
           "STATE_DIR": "/media/videos/.metube",
-          "TEMP_DIR": "/media/videos",
-          "CUSTOM_DIRS": "/media"
+          "TEMP_DIR": "/media/videos"
         },
         "memory": "512m",
         "cpus": "1.5"
