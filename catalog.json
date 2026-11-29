@@ -269,6 +269,40 @@
         "timeoutSec": 180
       },
       "postShell": "sleep 5; {{DOCKER}} exec alist /app/alist admin set '{{ENV:ALIST_ADMIN_PASSWORD}}' && echo 'admin 密码已设为安装参数；去 :8800 登录加网盘存储'"
+    },
+    {
+      "id": "ytdlp",
+      "name": "MeTube (yt-dlp)",
+      "desc": "β 未在 MINAS 实测。yt-dlp 网页版：贴链接就下载(YouTube/B站/Twitter 等上千站点)，支持歌单/频道订阅追更，可在设置里上传 cookies.txt 下载会员限定内容。下载落 /media 用户库树(影音库可见)，默认目录 /media/videos。页面无登录，局域网内均可访问",
+      "version": "latest",
+      "beta": true,
+      "registerId": 909,
+      "iconFile": "ytdlp.png",
+      "docker": {
+        "image": "alexta69/metube:latest",
+        "ports": [
+          "8900:8081"
+        ],
+        "volumes": [
+          "{{POOL}}:/media"
+        ],
+        "env": {
+          "PUID": "0",
+          "PGID": "0",
+          "TZ": "Asia/Shanghai",
+          "DOWNLOAD_DIR": "/media/videos",
+          "STATE_DIR": "/media/videos/.metube",
+          "TEMP_DIR": "/media/videos",
+          "CUSTOM_DIRS": "/media"
+        },
+        "memory": "512m",
+        "cpus": "1.5"
+      },
+      "health": {
+        "url": "http://127.0.0.1:8900/",
+        "timeoutSec": 240
+      },
+      "postShell": "echo '下载默认 /media/videos；下载卡片可切目录(CUSTOM_DIRS=/media 全库可选)；会员/登录站视频在 ⚙️ 里上传 cookies.txt'"
     }
   ]
 }
