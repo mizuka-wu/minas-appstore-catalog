@@ -301,7 +301,7 @@
         "url": "http://127.0.0.1:8900/",
         "timeoutSec": 240
       },
-      "postShell": "echo '下载默认 /media/videos；下载卡片可切目录(CUSTOM_DIRS=/media 全库可选)；会员/登录站视频在 ⚙️ 里上传 cookies.txt'"
+      "postShell": "echo '下载默认 /media/videos；Advanced Options 里 Download Folder 可选其下子目录；会员/登录站视频在 ⚙️ 里上传 cookies.txt'"
     }
   ]
 }
